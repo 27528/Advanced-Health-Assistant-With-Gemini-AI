@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced Health Assistant AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🩺 Advanced Health Assistant AI</h1>
+      <p id="module-description">Select a module to begin</p>
+    </header>
+
+    <nav class="menu">
+      <button onclick="selectModule('symptoms')">Symptoms</button>
+      <button onclick="selectModule('prevention')">Prevention</button>
+      <button onclick="selectModule('nutrition')">Nutrition</button>
+      <button onclick="selectModule('recommendations')">Recommendations</button>
+    </nav>
+
+    <div id="chat" class="chat-area"></div>
+
+    <div class="input-area">
+      <input id="name" placeholder="Your name" />
+      <input id="age" type="number" placeholder="Age" />
+      <input id="location" placeholder="City" />
+      <input id="question" placeholder="Describe your symptoms or question..." />
+      <button onclick="send()">Send</button>
+      <button onclick="resetChat()">Delete / Reset</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
